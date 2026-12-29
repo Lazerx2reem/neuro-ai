@@ -11,7 +11,7 @@ The same small tasks (bandits, the two-step task) and the same method (fit a cog
 | Stage | What | Status |
 |---|---|---|
 | On-ramp | Core concepts: [`notes/`](notes/) and the [study guide](notes/00-study-guide.md) | In progress |
-| Project 1 | [Dopamine as a prediction error](projects/01-td-dopamine/) (simulation) | Not started |
+| Project 1 | [Dopamine as a prediction error](projects/01-td-dopamine/) (simulation) | Ready to work through |
 | Project 2 | [Bandit task: humans vs a local LLM](projects/02-bandit-humans-vs-llm/) | Not started |
 | Project 3 | [Predicting brain activity from model layers](projects/03-brain-encoding/) | Not started |
 | Project 4 | [Does AI help hurt later unassisted performance?](projects/04-ai-and-learning/) | Not started |
@@ -36,7 +36,8 @@ Each project folder follows one pattern:
 ```sh
 brew install uv          # once
 uv sync                  # creates .venv with Python 3.12 and all dependencies
-uv run pytest            # runs every project's tests
+uv run pytest            # runs every project's tests against the reference solutions
+NEURO_IMPL=starter uv run pytest projects/01-td-dopamine   # checks your own work on one project
 ```
 
 Datasets are not stored in this repository. [`data/README.md`](data/README.md) records where each one comes from, its licence, and how to download it.
@@ -44,3 +45,4 @@ Datasets are not stored in this repository. [`data/README.md`](data/README.md) r
 ## Progress log
 
 - **2026-12-30** Repository created. Field survey done across four directions; roadmap and shortlist written.
+- **2026-12-30** Project 1 built: primer, starter with three pieces to implement, reference solution, 19 tests, four figures.
