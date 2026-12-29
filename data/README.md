@@ -12,6 +12,10 @@ Nothing in this folder is committed except this file. Each dataset is downloaded
 
 **No stated licence** means: use it locally for learning, do not copy any of it into this repository (no files, extracts or quoted text), and ask the authors before redistributing anything derived from it. Aggregate statistics and figures you compute yourself are fine.
 
+## Logs we generate
+
+`llm-logs/02-bandit/` holds one raw record per language-model call from project 2 (about 24 MB). The compact choice tables used by the analysis are committed in the project folder, so the logs are only needed to audit individual replies.
+
 ## Getting the data
 
 ```sh

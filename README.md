@@ -12,7 +12,7 @@ The same small tasks (bandits, the two-step task) and the same method (fit a cog
 |---|---|---|
 | On-ramp | Core concepts: [`notes/`](notes/) and the [study guide](notes/00-study-guide.md) | In progress |
 | Project 1 | [Dopamine as a prediction error](projects/01-td-dopamine/) (simulation) | Ready to work through |
-| Project 2 | [Bandit task: humans vs a local LLM](projects/02-bandit-humans-vs-llm/) | Not started |
+| Project 2 | [Bandit task: humans vs a local LLM](projects/02-bandit-humans-vs-llm/) | Ready to work through |
 | Project 3 | [Predicting brain activity from model layers](projects/03-brain-encoding/) | Not started |
 | Project 4 | [Does AI help hurt later unassisted performance?](projects/04-ai-and-learning/) | Ready to work through |
 | Original project | Chosen after the four above; shortlist below | Not started |
@@ -47,3 +47,4 @@ Datasets are not stored in this repository. [`data/README.md`](data/README.md) r
 - **2026-12-30** Repository created. Field survey done across four directions; roadmap and shortlist written.
 - **2026-12-30** Project 1 built: primer, starter with three pieces to implement, reference solution, 19 tests, four figures.
 - **2026-12-30** Project 4 built: reanalysis of three public trials of AI assistance. Two of three reproduce; the first depends on its exclusion rule.
+- **2026-12-30** Project 2 built: five choice models fitted to 44 people and to 132 runs of a local language model. The human result reproduces; the model did not learn the task in this format and showed a strong list-position habit.
