@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Datasets and model weights stay out of git (see data/README.md)
+data/*
+!data/README.md
+*.safetensors
+*.gguf
+*.pt
+
+# Secrets
+.env
+.env.*
+
+# macOS
+.DS_Store
