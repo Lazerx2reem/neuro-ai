@@ -196,3 +196,29 @@ Comparing regions within each person, no difference is reliable: the smallest p-
 - A reliable advantage for deduction regions.
 
 **Still open:** whether larger models add something beyond wording, whether the remaining signal shared between people is about reasoning, and how much comes from the fixed order. None of this tests the paper's other main result, that brain data can be used to improve a model's reasoning.
+
+# Part C: does the picture change with other models?
+
+Part B ran one of the paper's ten models. The biggest open question is whether the others add something beyond wording. Two more of the ten fit on a laptop: **Qwen3-4B** and **Phi-4-mini-instruct** (3.8 billion weights). The remaining seven need a larger machine.
+
+## Plan, fixed before running the new models
+
+This section was committed before any new model was run, so the choices below cannot have been tuned to the answer. Qwen2-1.5B is the exception: its results above were already known when this was written.
+
+**Same pipeline.** Everything is as in Part B: the published prompts and unit selection, the same 70 problems, ten participants, folds and penalties. Each new model must first reproduce its published score before anything else is read from it.
+
+**The one headline test.** For each problem type, take each participant's "beyond wording" score in the deduction regions (localised units, 5 shuffled folds, 10 fold seeds) and average it over the three models. Compare the group median with 500 shuffles of problems within runs, using the same shuffle for every model. That is two tests, one per type; both are reported, and the smaller p-value is doubled.
+
+**Per model, also reported:**
+
+- the "beyond wording" score for each type, with its own shuffle p-value, corrected for six tests (Holm);
+- the model against word counts alone, within each type, paired over participants;
+- trained against untrained weights (three random seeds);
+- whole run held out, and "beyond task type" for all problems;
+- deduction regions against language and multiple-demand regions.
+
+**How it will be read.**
+
+- *Headline p below 0.05:* these models carry something about individual problems beyond their wording. Part B's negative result was then about one small model.
+- *Otherwise:* no evidence of it in three of the ten models. With ten people that is still not evidence of absence, and the larger models remain untested.
+- A rise in the "beyond wording" score from the 1.5-billion to the 4-billion models is worth noting but, with three models, proves nothing.
