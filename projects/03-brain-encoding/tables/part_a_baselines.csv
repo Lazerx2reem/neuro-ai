@@ -1,0 +1,8 @@
+features,score,seed_sd
+"published recipe, layer 22",0.3818,0.0000
+"gpt2-xl, layer chosen inside training folds",0.3514,0.0140
+"gpt2-xl_untrained, layer chosen inside training folds",0.2097,0.0100
+words,0.0322,0.0273
+characters,0.2203,0.0025
+surprisal,0.2195,0.0034
+all three descriptors,0.2719,0.0035
