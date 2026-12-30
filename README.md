@@ -2,6 +2,12 @@
 
 A hands-on path into neuroscience + AI, focused on **decisions and reasoning**: how they work in brains, in AI models, and in people who use AI. The path runs through four small replication projects, then one original research project.
 
+## Using this to learn
+
+Anyone can follow the same path. Each project is self-contained: read its primer, fill in the starter exercises, run the tests, then compare with the reference solution. No neuroscience background is assumed. Start with [project 1](projects/01-td-dopamine/), which needs no data.
+
+**What this is, and is not.** These are learning replications by a student, not peer-reviewed research. Where a write-up re-examines a published study, it uses the data and code the authors generously made public, covers only part of their work, and may contain mistakes. If you find one, please open an issue.
+
 ## Why decision-making is the spine
 
 The same small tasks (bandits, the two-step task) and the same method (fit a cognitive model to choices, and check the fit can recover known answers) show up across the field. Learn that toolkit once, then point it at simulated agents, human data, a language model, and brain recordings in turn.
@@ -52,6 +58,10 @@ NEURO_IMPL=starter uv run pytest projects/01-td-dopamine   # checks your own wor
 ```
 
 Datasets are not stored in this repository. [`data/README.md`](data/README.md) records where each one comes from, its licence, and how to download it.
+
+## Licence
+
+Everything in this repository is under the [MIT licence](LICENSE). The datasets are not part of it: each belongs to its authors and has its own terms, listed in [`data/README.md`](data/README.md).
 
 ## Progress log
 
